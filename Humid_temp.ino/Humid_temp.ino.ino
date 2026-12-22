@@ -22,7 +22,7 @@ void loop() {
   lcd.print(t);
   lcd.write(" C");
   lcd.setCursor(0, 1);
-  lcd.write("Humidity: ");
+  lcd.write("Humid: ");
   lcd.print(h);
   lcd.write(" %");
 }
